@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Type__c</fullName>
+    <description>Type of plastic (PET, HDPE, PVC, etc.)</description>
+    <label>Type</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>HDPE</fullName>
+                <default>false</default>
+                <label>HDPE</label>
+            </value>
+            <value>
+                <fullName>PET</fullName>
+                <default>false</default>
+                <label>PET</label>
+            </value>
+            <value>
+                <fullName>PVC</fullName>
+                <default>false</default>
+                <label>PVC</label>
+            </value>
+            <value>
+                <fullName>etc</fullName>
+                <default>false</default>
+                <label>etc</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
